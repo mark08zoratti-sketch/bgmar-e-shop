@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>B.&G. Mar. S.R.L. | Shop Nautica e Ricambi - Fiumicino</title>
+  <meta name="description" content="Zattere entro e fuori 12 miglia, kit segnalazione, oli Liqui Moly, ricambi FPT/Solé (FPT Advanced). Motori fuoribordo: preventivo. Spedizione e ritiro a Fiumicino." />
+  <meta name="theme-color" content="#0b1220" />
+
+  <!-- snipcart: carrello + checkout -->
+  <!-- 1) crea account su snipcart.com  2) incolla la tua API key qui sotto -->
+  <script async src="https://cdn.snipcart.com/themes/v3.4.1/default/snipcart.js"></script>
+  <link rel="stylesheet" href="https://cdn.snipcart.com/themes/v3.4.1/default/snipcart.css" />
+  <div id="snipcart" data-api-key="INCOLLA_QUI_LA_TUA_SNIPCART_API_KEY" hidden></div>
+
+  <style>
+    :root{
+      --bg:#0b1220;
+      --line:rgba(255,255,255,.12);
+      --text:#eaf0ff;
+      --muted:#a7b3cc;
+      --accent:#4fd1c5;
+      --accent2:#6b7cff;
+      --shadow: 0 18px 55px rgba(0,0,0,.38);
+      --r:18px;
+      --max:1150px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+      background:
+        radial-gradient(1200px 600px at 15% -10%, rgba(107,124,255,.35), transparent 60%),
+        radial-gradient(1000px 600px at 90% 10%, rgba(79,209,197,.22), transparent 60%),
+        var(--bg);
+      color:var(--text);
+      overflow-x:hidden;
+    }
+    a{color:inherit;text-decoration:none}
+    .container{width:min(var(--max), 92vw); margin:0 auto}
+    .nav{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter: blur(10px);
+      background: rgba(11,18,32,.62);
+      border-bottom:1px solid var(--line);
+    }
+    .nav-inner{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:14px 0; gap:14px;
+    }
+    .brand{display:flex; align-items:center; gap:10px; font-weight:800}
+    .logo{
+      width:34px; height:34px; border-radius:12px;
+      background: linear-gradient(135deg, var(--accent2), var(--accent));
+      border:1px solid rgba(255,255,255,.18);
+      box-shadow: 0 14px 35px rgba(107,124,255,.22);
+    }
+    .links{display:flex; gap:10px; align-items:center}
+    .links a{
+      padding:10px 12px; border-radius:12px;
+      color:var(--muted);
+      transition:.2s ease;
+    }
+    .links a:hover{background:rgba(255,255,255,.06); color:var(--text)}
+    .btn{
+      display:inline-flex; align-items:center; gap:10px;
+      padding:10px 14px; border-radius:14px;
+      border:1px solid var(--line);
+      background:rgba(255,255,255,.06);
+      transition:.2s ease;
+      cursor:pointer;
+      user-select:none;
+    }
+    .btn:hover{transform:translateY(-1px); background:rgba(255,255,255,.09)}
+    .btn.primary{
+      border:0;
+      color:#07111f;
+      font-weight:800;
+      background:linear-gradient(135deg, var(--accent2), var(--accent));
+      box-shadow: 0 18px 45px rgba(79,209,197,.16);
+    }
+    .btn.badge{
+      padding:9px 12px;
+      border-radius:999px;
+    }
+    .pill{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:7px 10px;
+      border-radius:999px;
+      border:1px solid var(--line);
+      color:var(--muted);
+      background: rgba(255,255,255,.04);
+      font-size:13px;
+    }
+
+    header{padding:64px 0 18px}
+    .hero{
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:14px;
+      align-items:stretch;
+    }
+    .card{
+      border-radius: var(--r);
+      border:1px solid var(--line);
+      background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.03));
+      box-shadow: var(--shadow);
+      padding:18px;
+    }
+    h1{
+      font-size: clamp(28px, 4vw, 44px);
+      margin:12px 0 10px;
+      line-height:1.08;
+    }
+    .lead{color:var(--muted); line-height:1.6; margin:0 0 14px}
+    .search-row{
+      display:flex; gap:10px; flex-wrap:wrap; margin-top:10px;
+      align-items:center;
+    }
+    input[type="search"]{
+      flex:1 1 240px;
+      padding:12px 12px;
+      border-radius:14px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      color:var(--text);
+      outline:none;
+    }
+    input[type="search"]:focus{border-color: rgba(107,124,255,.55); box-shadow: 0 0 0 4px rgba(107,124,255,.12)}
+
+    section{padding:16px 0}
+    .section-title{
+      display:flex; justify-content:space-between; align-items:flex-end;
+      gap:12px; margin: 10px 0;
+    }
+    .section-title .hint{color:var(--muted); font-size:14px}
+    .chips{
+      display:flex; gap:8px; flex-wrap:wrap; margin: 10px 0 14px;
+    }
+    .chip{
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      color: var(--muted);
+      cursor:pointer;
+      transition:.2s ease;
+      font-size:13px;
+    }
+    .chip:hover{background: rgba(255,255,255,.07); color: var(--text)}
+    .chip.active{color:#07111f; border:0; background: linear-gradient(135deg, var(--accent2), var(--accent)); font-weight:800}
+
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:12px;
+    }
+    .product{
+      border-radius: var(--r);
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      padding:14px;
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+      min-height: 220px;
+      transition:.2s ease;
+      position:relative;
+      overflow:hidden;
+    }
+    .product:hover{transform: translateY(-2px); background: rgba(255,255,255,.06)}
+    .thumb{
+      height:120px;
+      border-radius: 16px;
+      border:1px solid var(--line);
+      background:
+        radial-gradient(100px 80px at 25% 30%, rgba(255,255,255,.16), transparent 60%),
+        linear-gradient(135deg, rgba(107,124,255,.25), rgba(79,209,197,.18));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color: rgba(255,255,255,.85);
+      font-size:13px;
+      text-align:center;
+      padding:10px;
+    }
+    .row{display:flex; justify-content:space-between; gap:10px; align-items:flex-start}
+    .name{margin:0; font-size:15px}
+    .meta{color:var(--muted); font-size:13px; line-height:1.45}
+    .price{font-weight:800}
+    .actions{display:flex; gap:10px; flex-wrap:wrap; margin-top:auto}
+    .small{color:var(--muted); font-size:13px; line-height:1.55}
+
+    .two{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:12px;
+      align-items:stretch;
+    }
+    form{display:grid; gap:10px}
+    input, textarea, select{
+      width:100%;
+      padding:12px 12px;
+      border-radius:14px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      color:var(--text);
+      outline:none;
+    }
+    textarea{min-height:120px; resize:vertical}
+    footer{
+      padding: 22px 0 40px;
+      color:var(--muted);
+      border-top:1px solid var(--line);
+      margin-top: 18px;
+    }
+    .float{
+      position:fixed;
+      right:16px; bottom:16px;
+      z-index:60;
+      display:flex; flex-direction:column; gap:10px;
+    }
+    .note{
+      border-radius: 16px;
+      border:1px solid var(--line);
+      background: rgba(0,0,0,.25);
+      padding:12px;
+      box-shadow: var(--shadow);
+    }
+
+    @media (max-width: 950px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr}
+      .links{display:none}
+    }
+  </style>
+</head>
+
+<body>
+  <div class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#home">
+        <span class="logo" aria-hidden="true"></span>
+        <span id="shopName">B.&G. Mar. S.R.L.</span>
+      </a>
+
+      <div class="links">
+        <a href="#shop">shop</a>
+        <a href="#categorie">categorie</a>
+        <a href="#contatti">contatti</a>
+      </div>
+
+      <div style="display:flex; gap:10px; align-items:center">
+        <button class="btn badge snipcart-checkout" type="button" aria-label="Carrello">
+          carrello
+          <span class="snipcart-items-count" style="font-weight:800">0</span>
+        </button>
+        <a class="btn primary" href="#shop">acquista</a>
+      </div>
+    </div>
+  </div>
+
+  <header id="home">
+    <div class="container hero">
+      <div class="card">
+        <span class="pill">shop online • spedizione e ritiro a Fiumicino</span>
+        <h1>Nautica, ricambi e sicurezza: acquisto online</h1>
+        <p class="lead">
+          Zattere entro e fuori 12 miglia, kit di segnalazione, oli Liqui Moly, ricambi FPT e Solé (FPT Advanced).
+          Motori fuoribordo: preventivo su richiesta.
+        </p>
+
+        <div class="search-row">
+          <input id="search" type="search" placeholder="cerca (es. fpt, solé, liqui moly, zattera, tohatsu)" />
+          <button class="btn" id="clearBtn" type="button">svuota</button>
+          <button class="btn primary snipcart-checkout" type="button">vai al checkout</button>
+        </div>
+
+        <p class="small" style="margin:12px 0 0">
+          per articoli regolamentati (es. pirotecnici) trovi “richiedi disponibilità”.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="note">
+          <div style="display:flex; justify-content:space-between; gap:10px; align-items:flex-start">
+            <div>
+              <div style="font-weight:800; margin-bottom:6px">B.&G. Mar. S.R.L. • Fiumicino</div>
+              <div class="small">spedizione in Italia • ritiro in sede</div>
+            </div>
+            <div class="pill">supporto rapido</div>
+          </div>
+          <div class="small" style="margin-top:10px">
+            WhatsApp: 349 605 8296<br>
+            Orari: (inserisci qui)
+          </div>
+        </div>
+
+        <div class="note" style="margin-top:12px">
+          <div style="font-weight:800; margin-bottom:6px">Pagamenti online</div>
+          <div class="small">
+            carrello e checkout con Snipcart (carte / Apple Pay / Google Pay dipende dalla configurazione)
+          </div>
+        </div>
+
+        <div class="note" style="margin-top:12px">
+          <div style="font-weight:800; margin-bottom:6px">Motori fuoribordo</div>
+          <div class="small">
+            i motori vengono gestiti a preventivo (disponibilità, allestimento, consegna, garanzia).
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="categorie">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <div style="font-size:20px; font-weight:800">Categorie</div>
+          <div class="hint">tocca una categoria per filtrare</div>
+        </div>
+        <div class="hint" id="resultCount"></div>
+      </div>
+
+      <div class="chips" id="chips"></div>
+    </div>
+  </section>
+
+  <section id="shop">
+    <div class="container">
+      <div class="section-title">
+        <div style="font-size:20px; font-weight:800">Shop</div>
+        <div class="hint">prodotti esempio: aggiorna prezzi e codici reali</div>
+      </div>
+
+      <div class="grid" id="productGrid"></div>
+    </div>
+  </section>
+
+  <section id="contatti">
+    <div class="container">
+      <div class="section-title">
+        <div style="font-size:20px; font-weight:800">Richieste e preventivi</div>
+        <div class="hint">ricambi con codice, motori, articoli non in lista</div>
+      </div>
+
+      <div class="two">
+        <div class="card">
+          <div style="font-weight:800; margin-bottom:10px">Invia richiesta su WhatsApp</div>
+          <form id="quoteForm">
+            <select id="topic">
+              <option value="Ricambi">Ricambi motore (FPT / Solé / altro)</option>
+              <option value="Oli">Oli Liqui Moly</option>
+              <option value="Motori fuoribordo">Motori fuoribordo (preventivo)</option>
+              <option value="Sicurezza">Sicurezza / segnalazione</option>
+              <option value="Altro">Altro</option>
+            </select>
+            <input id="name" placeholder="nome e cognome" required />
+            <input id="phone" placeholder="telefono / whatsapp" required />
+            <input id="email" placeholder="email (opzionale)" />
+            <textarea id="message" placeholder="scrivi cosa ti serve (marca, modello, anno, codice, quantità, ecc.)" required></textarea>
+            <button class="btn primary" type="submit">invia su whatsapp</button>
+            <div class="small">si apre WhatsApp con il messaggio già pronto</div>
+          </form>
+        </div>
+
+        <div class="card">
+          <div style="font-weight:800; margin-bottom:10px">Info utili</div>
+          <div class="small">
+            sede: Fiumicino (inserisci indirizzo)<br>
+            WhatsApp: 349 605 8296<br>
+            email: (inserisci email)<br><br>
+            spedizione: Italia (corriere)<br>
+            ritiro: disponibile in sede
+          </div>
+
+          <div class="note" style="margin-top:12px">
+            <div style="font-weight:800; margin-bottom:6px">Articoli regolamentati</div>
+            <div class="small">
+              per alcuni prodotti (es. pirotecnici) la vendita/spedizione può richiedere verifiche e modalità specifiche.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container small">
+      © <span id="year"></span> B.&G. Mar. S.R.L. • Fiumicino
+      <br>aggiungi: Privacy • Cookie • Termini • Spedizioni • Resi
+    </div>
+  </footer>
+
+  <div class="float">
+    <a class="btn primary" id="waBtn" href="#" target="_blank" rel="noopener">whatsapp</a>
+    <button class="btn snipcart-checkout" type="button">apri carrello</button>
+  </div>
+
+  <script>
+    // WhatsApp in formato internazionale per wa.me (Italia +39)
+    const WA_PHONE = "393496058296";
+
+    // prodotti acquistabili (esempi). metti codici e prezzi reali.
+    const PRODUCTS = [
+      {
+        id:"zatt-12m-4p",
+        name:"Zattera entro 12 miglia (4 persone) - esempio",
+        price: 699.00,
+        category:"Zattere",
+        brand:"Safety",
+        desc:"Zattera costiera entro 12 miglia. Verifica dotazioni e normativa per il tuo caso.",
+        imageText:"zattera entro 12 miglia"
+      },
+      {
+        id:"zatt-oltre-12m-6p",
+        name:"Zattera oltre 12 miglia (6 persone) - esempio",
+        price: 1199.00,
+        category:"Zattere",
+        brand:"Safety",
+        desc:"Zattera per navigazione oltre 12 miglia. Configurazioni variabili, chiedi conferma.",
+        imageText:"zattera oltre 12 miglia"
+      },
+      {
+        id:"lm-10w40-5l",
+        name:"Liqui Moly 10W-40 (5L) - esempio",
+        price: 49.90,
+        category:"Oli Liqui Moly",
+        brand:"Liqui Moly",
+        desc:"Inserisci specifica corretta e compatibilità motore.",
+        imageText:"olio Liqui Moly"
+      },
+      {
+        id:"lm-gear-oil-1l",
+        name:"Liqui Moly gear oil (1L) - esempio",
+        price: 18.90,
+        category:"Oli Liqui Moly",
+        brand:"Liqui Moly",
+        desc:"Inserisci gradazione e compatibilità piede/trasmissione.",
+        imageText:"olio trasmissione"
+      },
+      {
+        id:"fpt-filter-oil",
+        name:"Filtro olio FPT - esempio",
+        price: 22.00,
+        category:"Ricambi FPT/Solé",
+        brand:"FPT",
+        desc:"Inserisci codice ricambio reale per evitare errori.",
+        imageText:"ricambio FPT"
+      },
+      {
+        id:"sole-impeller",
+        name:"Girante Solé (FPT Advanced) - esempio",
+        price: 34.00,
+        category:"Ricambi FPT/Solé",
+        brand:"Solé",
+        desc:"Inserisci compatibilità (modello motore) e codice.",
+        imageText:"girante Solé"
+      },
+      {
+        id:"kit-segnalazione-base",
+        name:"Kit segnalazione base - esempio",
+        price: 39.90,
+        category:"Segnalazione & safety",
+        brand:"Safety",
+        desc:"Contenuto variabile: aggiorna lista e normativa di riferimento.",
+        imageText:"kit segnalazione"
+      }
+    ];
+
+    // non acquistabili: solo info/preventivo (motori + articoli regolamentati)
+    const INFO_ONLY = [
+      {
+        name:"Razzi di segnalazione (solo info)",
+        category:"Segnalazione & safety",
+        desc:"Articolo soggetto a regole. Scrivici per disponibilità e modalità.",
+        tag:"richiedi disponibilità"
+      },
+      {
+        name:"Motore fuoribordo Tohatsu (preventivo)",
+        category:"Motori fuoribordo",
+        desc:"Gestito a preventivo (modello, gambo, potenza, accessori, tempi).",
+        tag:"preventivo"
+      },
+      {
+        name:"Motore fuoribordo (altri brand) (preventivo)",
+        category:"Motori fuoribordo",
+        desc:"Gestito a preventivo. Invia modello/potenza e uso previsto.",
+        tag:"preventivo"
+      }
+    ];
+
+    const CATEGORIES = ["tutte","Zattere","Segnalazione & safety","Oli Liqui Moly","Ricambi FPT/Solé","Motori fuoribordo"];
+
+    const grid = document.getElementById("productGrid");
+    const chips = document.getElementById("chips");
+    const search = document.getElementById("search");
+    const clearBtn = document.getElementById("clearBtn");
+    const resultCount = document.getElementById("resultCount");
+
+    let activeCategory = "tutte";
+
+    function money(v){
+      return v.toLocaleString("it-IT",{style:"currency", currency:"EUR"});
+    }
+
+    function makeChip(label){
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "chip" + (label===activeCategory ? " active":"");
+      b.textContent = label;
+      b.addEventListener("click", () => {
+        activeCategory = label;
+        [...chips.children].forEach(x => x.classList.remove("active"));
+        b.classList.add("active");
+        render();
+      });
+      return b;
+    }
+
+    function escapeHtml(s){
+      return (s || "")
+        .replaceAll("&","&amp;")
+        .replaceAll("<","&lt;")
+        .replaceAll(">","&gt;")
+        .replaceAll('"',"&quot;");
+    }
+
+    function wireWAButtons(){
+      document.querySelectorAll("[data-wa]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const item = decodeURIComponent(btn.getAttribute("data-wa"));
+          const msg = `Ciao B.&G. Mar. S.R.L., mi interessa: ${item}. Mi dai disponibilità/prezzo e tempi (spedizione o ritiro a Fiumicino)?`;
+          const url = `https://wa.me/${WA_PHONE}?text=${encodeURIComponent(msg)}`;
+          window.open(url, "_blank", "noopener");
+        }, { once:true });
+      });
+
+      const waBtn = document.getElementById("waBtn");
+      const msg = "Ciao B.&G. Mar. S.R.L., vorrei informazioni su prodotti nautica/ricambi e acquisto online.";
+      waBtn.href = `https://wa.me/${WA_PHONE}?text=${encodeURIComponent(msg)}`;
+    }
+
+    function render(){
+      const q = (search.value || "").trim().toLowerCase();
+
+      const list = PRODUCTS.filter(p => {
+        const inCat = activeCategory === "tutte" || p.category === activeCategory;
+        const inSearch =
+          !q ||
+          (p.name + " " + p.brand + " " + p.category + " " + p.desc).toLowerCase().includes(q);
+        return inCat && inSearch;
+      });
+
+      grid.innerHTML = "";
+
+      list.forEach(p => {
+        const el = document.createElement("div");
+        el.className = "product";
+        el.innerHTML = `
+          <div class="thumb">${p.imageText || "prodotto"}</div>
+          <div class="row">
+            <div>
+              <div class="name">${p.name}</div>
+              <div class="meta">${p.brand} • ${p.category}</div>
+            </div>
+            <div class="price">${money(p.price)}</div>
+          </div>
+          <div class="meta">${p.desc}</div>
+          <div class="actions">
+            <button class="btn primary snipcart-add-item"
+              data-item-id="${p.id}"
+              data-item-price="${p.price}"
+              data-item-url="/"
+              data-item-description="${escapeHtml(p.desc)}"
+              data-item-image=""
+              data-item-name="${escapeHtml(p.name)}"
+              data-item-custom1-name="Note (opzionale)"
+              data-item-custom1-type="text"
+              data-item-custom1-required="false"
+            >aggiungi al carrello</button>
+            <button class="btn" type="button" data-wa="${encodeURIComponent(p.name)}">chiedi info</button>
+          </div>
+        `;
+        grid.appendChild(el);
+      });
+
+      const showInfoOnly = INFO_ONLY.filter(x => {
+        const inCat = activeCategory === "tutte" || x.category === activeCategory;
+        const inSearch = !q || (x.name + " " + x.category + " " + x.desc).toLowerCase().includes(q);
+        return inCat && inSearch;
+      });
+
+      showInfoOnly.forEach(x => {
+        const el = document.createElement("div");
+        el.className = "product";
+        el.innerHTML = `
+          <div class="thumb">${x.tag}</div>
+          <div class="row">
+            <div>
+              <div class="name">${x.name}</div>
+              <div class="meta">${x.category}</div>
+            </div>
+            <div class="price">preventivo</div>
+          </div>
+          <div class="meta">${x.desc}</div>
+          <div class="actions">
+            <button class="btn primary" type="button" data-wa="${encodeURIComponent(x.name)}">richiedi su whatsapp</button>
+            <a class="btn" href="#contatti">modulo</a>
+          </div>
+        `;
+        grid.appendChild(el);
+      });
+
+      resultCount.textContent = `${list.length + showInfoOnly.length} risultati`;
+      wireWAButtons();
+    }
+
+    // chips
+    CATEGORIES.forEach(c => chips.appendChild(makeChip(c)));
+
+    // search
+    search.addEventListener("input", render);
+    clearBtn.addEventListener("click", () => { search.value=""; render(); });
+
+    // form whatsapp
+    document.getElementById("quoteForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const topic = document.getElementById("topic").value;
+      const name = document.getElementById("name").value.trim();
+      const ph = document.getElementById("phone").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const msg = document.getElementById("message").value.trim();
+      const full =
+        `Ciao B.&G. Mar. S.R.L. (Fiumicino), richiesta: ${topic}\n` +
+        `Nome: ${name}\nTelefono: ${ph}\n` +
+        (email ? `Email: ${email}\n` : "") +
+        `Dettagli: ${msg}\n` +
+        `Preferenza: spedizione / ritiro`;
+      const url = `https://wa.me/${WA_PHONE}?text=${encodeURIComponent(full)}`;
+      window.open(url, "_blank", "noopener");
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+    render();
+  </script>
+</body>
+</html>
